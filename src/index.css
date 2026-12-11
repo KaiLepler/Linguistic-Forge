@@ -1,0 +1,39 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* High Density Theme Colors */
+  --color-bg-main: #0d1117;
+  --color-bg-secondary: #161b22;
+  --color-bg-tertiary: #010409;
+  --color-text-main: #c9d1d9;
+  --color-text-bright: #f0f6fc;
+  --color-text-muted: #8b949e;
+  --color-border-main: #30363d;
+  --color-accent-blue: #58a6ff;
+  --color-accent-green: #238636;
+  --color-accent-green-bright: #3fb950;
+  --color-accent-orange: #d29922;
+  --color-accent-red: #f85149;
+}
+
+@layer base {
+  body {
+    @apply font-mono bg-bg-main text-text-main;
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+  }
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

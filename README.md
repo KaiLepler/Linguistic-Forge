@@ -1,11 +1,37 @@
-<div align="center">
+# Linguistic Forge
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Linguistic Forge is a specialized AI-driven localization ecosystem designed for high-precision translation of structured data, with a focus on Swiss-localized languages.
 
-  <h1>Built with AI Studio</h2>
+## Quick Start
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+### 1. Configure Environment
+Create a `.env` file in the root directory:
+```env
+GEMINI_API_KEY=your_google_ai_studio_api_key
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+### 2. Install Dependencies
+```bash
+npm install
+```
 
-</div>
+### 3. Launch Development Server
+```bash
+npm run dev
+```
+The application will be available at `http://localhost:3000`.
+
+### 4. Build for Production
+```bash
+npm run build
+npm run start
+```
+
+## Core Features
+- **AI Translation**: Leveraging Gemini Pro for context-aware translations.
+- **Translation Memory (TM)**: persistent storage of verified translations via SQLite.
+- **Semantic Search**: Vector embeddings for finding "fuzzy" matches in memory.
+- **Health Checks**: Automated diagnostics for trailing punctuation, casing, and untranslated strings.
+
+## Documentation
+Comprehensive end-user and architectural documentation is available within the application's "Docs" tab.

@@ -1,0 +1,16 @@
+site_name: Linguistic Forge Documentation
+theme:
+  name: material
+  palette:
+    primary: teal
+    accent: indigo
+nav:
+  - Welcome: index.md
+  - Getting Started: getting-started.md
+  - CLI Reference: cli.md
+  - Features:
+      - AI Translation: features/translation.md
+      - Translation Memory: features/memory.md
+      - Quality Rules: features/rules.md
+      - Health & Integrity: features/health.md
+  - Architecture: architecture.md
